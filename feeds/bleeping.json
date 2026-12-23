@@ -1,7 +1,22 @@
 {
   "source": "https://www.bleepingcomputer.com/feed/",
-  "updated": "2026-12-23T11:42:33Z",
+  "updated": "2026-12-23T18:30:12Z",
   "items": [
+    {
+      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+      "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+      "pubDate": "Wed, 23 Dec 2026 12:40:49 -0500"
+    },
+    {
+      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+      "pubDate": "Wed, 23 Dec 2026 10:00:10 -0500"
+    },
+    {
+      "title": "Game marketplace itch.io discloses data breach affecting early users",
+      "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+      "pubDate": "Wed, 23 Dec 2026 08:54:39 -0500"
+    },
     {
       "title": "Financial services giant Voya discloses data breach affecting advisors",
       "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
@@ -46,21 +61,6 @@
       "title": "Archetyp dark web marketplace admin gets nine years in prison",
       "link": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
       "pubDate": "Tue, 22 Dec 2026 07:17:34 -0500"
-    },
-    {
-      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-      "link": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
-      "pubDate": "Tue, 22 Dec 2026 06:11:31 -0500"
-    },
-    {
-      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-      "pubDate": "Tue, 22 Dec 2026 05:05:05 -0500"
-    },
-    {
-      "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
-      "link": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
-      "pubDate": "Tue, 22 Dec 2026 04:01:11 -0500"
     }
   ]
 }
