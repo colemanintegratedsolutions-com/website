@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard.html
+Disallow: /thanks.html
+Disallow: /tools/
+Disallow: /feeds/
+
+Sitemap: https://colemanintegrated.com/sitemap.xml
