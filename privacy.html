@@ -34,12 +34,99 @@
 
 
   <main class="section">
-    <div class="container narrow">
+    <div class="container narrow legal">
       <h1>Privacy Policy</h1>
-      <p>This is a placeholder. Replace with your real policy.</p>
+      <p class="muted">Effective 1 January 2027 · Last updated 27 December 2026</p>
+
+      <p>Coleman Integrated Solutions, LLC ("Coleman", "we", "us"), [REGISTERED ADDRESS — street, city, LA zip], operates the colemanintegrated.com website and the Coleman Integrated compliance and monitoring platform (the "Service"). This policy explains what we collect, why, how long we keep it, who else processes it, and the choices you have. It applies to visitors to our website and to the people who use the Service on behalf of a customer organisation.</p>
+
+      <h2>1. Who is responsible</h2>
+      <p>For website visitors and prospects, Coleman is the data controller. For data our customers put into the Service (device configurations, network telemetry, user accounts they create), the customer is the controller and Coleman processes that data on the customer's instructions under the <a href="terms.html">Terms of Service</a>.</p>
+
+      <h2>2. What we collect</h2>
+      <h3>Website and sales</h3>
+      <ul>
+        <li>Contact and demo requests: name, work e-mail, company, and anything you write in the message.</li>
+        <li>Basic server logs: IP address, browser type, pages requested, and timestamps, kept for security and capacity planning.</li>
+        <li>We do not run advertising trackers. The site uses no third-party analytics cookies.</li>
+      </ul>
+      <h3>Portal accounts</h3>
+      <ul>
+        <li>Name, e-mail address, role, and sign-in events for each user an administrator invites.</li>
+        <li>For password accounts: a salted password hash and, if enabled, an encrypted two-factor secret and hashed recovery codes. We never store the password itself.</li>
+        <li>For Microsoft Entra ID or OIDC sign-in: the identity provider's user identifier, name and e-mail.</li>
+        <li>An audit trail of administrative actions (who changed what, and when), which is part of the compliance evidence the Service exists to provide.</li>
+      </ul>
+      <h3>Data the Service collects from your network</h3>
+      <ul>
+        <li>Device running configurations, encrypted by the on-premises collector before upload. Credential values inside configurations (passwords, SNMP communities, shared keys) are redacted before storage and are never displayed.</li>
+        <li>Monitoring telemetry: reachability, SNMP metrics, hardware sensor readings, topology neighbours, and the syslog, trap and flow records you choose to forward. Flow records contain addresses, ports and byte counts, never packet contents.</li>
+        <li>Device credentials you enter for the collector to use are stored only in a key vault dedicated to your organisation and are not visible to Coleman staff.</li>
+      </ul>
+
+      <h2>3. Why we use it</h2>
+      <ul>
+        <li>To provide the Service: evaluate configurations against compliance frameworks, monitor devices, alert you, and produce evidence reports.</li>
+        <li>To run and secure the Service: authentication, abuse prevention, rate limiting, incident investigation, backups.</li>
+        <li>To bill and support you, and to respond to requests you send us.</li>
+        <li>To improve the Service using aggregated, de-identified usage information. We do not use customer network data to train machine-learning models.</li>
+      </ul>
+      <p>We do not sell personal information and we do not share it for cross-context behavioural advertising.</p>
+
+      <h2>4. Subprocessors</h2>
+      <p>These providers process data on our behalf. We hold each to confidentiality and security obligations.</p>
+      <table>
+        <thead><tr><th>Provider</th><th>Purpose</th><th>Data involved</th></tr></thead>
+        <tbody>
+          <tr><td>Microsoft Azure (United States, Central US region)</td><td>Hosting, database, storage, key vault, identity</td><td>All Service data</td></tr>
+          <tr><td>Twilio SendGrid</td><td>Transactional e-mail (invitations, alerts, reports)</td><td>Recipient addresses and message content</td></tr>
+          <tr><td>Twilio</td><td>SMS alerts, only if you enable them</td><td>Phone numbers and alert text</td></tr>
+          <tr><td>Stripe</td><td>Subscription billing</td><td>Billing contact and payment details; no network data</td></tr>
+          <tr><td>Anthropic</td><td>Optional AI features on the Enterprise plan, off unless you enable them</td><td>Failing controls, device type and the relevant configuration excerpts for a request</td></tr>
+        </tbody>
+      </table>
+      <p>We will update this list at least 30 days before adding a subprocessor that handles customer network data.</p>
+
+      <h2>5. How long we keep it</h2>
+      <table>
+        <thead><tr><th>Data</th><th>Retention</th></tr></thead>
+        <tbody>
+          <tr><td>Administrative audit log</td><td>Life of the customer account</td></tr>
+          <tr><td>Compliance runs and evidence packages</td><td>Life of the customer account</td></tr>
+          <tr><td>Device configuration snapshots (redacted)</td><td>90 days per device</td></tr>
+          <tr><td>Raw monitoring metrics</td><td>30 days, then hourly aggregates for 400 days</td></tr>
+          <tr><td>Reachability history, alerts and alert deliveries</td><td>30 days</td></tr>
+          <tr><td>Website contact and demo requests</td><td>Until the conversation ends, at most 24 months</td></tr>
+          <tr><td>Server logs</td><td>90 days</td></tr>
+        </tbody>
+      </table>
+      <p>When a customer account is closed, we delete its database records, storage and key vault within 30 days, except where a legal obligation or an active dispute requires us to keep specific records longer.</p>
+
+      <h2>6. Security</h2>
+      <p>Data is encrypted in transit (TLS 1.2 or higher) and at rest. The collector encrypts device data with a per-customer key before it leaves your network. Access to production is limited to named Coleman personnel with multi-factor authentication, and administrative actions are logged. Our <a href="https://github.com/colemanintegratedsolutions-com">security and architecture brief</a> describes the controls in detail; request it at <a href="mailto:security@colemanintegrated.com">security@colemanintegrated.com</a>.</p>
+
+      <h2>7. Where data is stored</h2>
+      <p>The Service runs in Microsoft Azure in the United States. If you need data to stay within another jurisdiction, the self-hosted edition of the Service runs entirely on your infrastructure; contact us.</p>
+
+      <h2>8. Your choices and rights</h2>
+      <ul>
+        <li>Portal users can view and correct their profile in the portal. Administrators can remove users at any time.</li>
+        <li>You may ask us to access, correct, export or delete personal information we hold about you, or to stop processing it, subject to our obligations to the customer organisation that controls that data. We respond within 30 days.</li>
+        <li>Residents of states with consumer privacy laws (for example California, Virginia, Colorado, Connecticut and Texas) may exercise the rights those laws grant by contacting us. We do not discriminate against anyone for exercising them.</li>
+        <li>To exercise a right or ask a question, write to <a href="mailto:security@colemanintegrated.com">security@colemanintegrated.com</a> or to the postal address above.</li>
+      </ul>
+
+      <h2>9. Children</h2>
+      <p>The Service is for businesses and is not directed at children under 16. We do not knowingly collect their information.</p>
+
+      <h2>10. Changes</h2>
+      <p>We will post changes here and update the date at the top. For material changes affecting customer data, we notify account administrators by e-mail at least 30 days in advance.</p>
+
+      <h2>11. Contact</h2>
+      <p>Coleman Integrated Solutions, LLC<br>[REGISTERED ADDRESS — street, city, LA zip]<br><a href="mailto:security@colemanintegrated.com">security@colemanintegrated.com</a></p>
     </div>
   </main>
 
-  <footer class="site-footer"><div class="container"><p>© <span id="year"></span> Coleman Integrated Solutions</p></div></footer>
+  <footer class="site-footer"><div class="container"><p>© <span id="year"></span> Coleman Integrated Solutions, LLC</p></div></footer>
 </body>
 </html>
