@@ -9,6 +9,7 @@
 <link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48.png"/>
 <link rel="apple-touch-icon" href="assets/favicon-48.png"/>
   <title>Thanks — Coleman Integrated Solutions</title>
+  <meta name="robots" content="noindex">
   <link rel="stylesheet" href="styles.css">
   <script defer src="scripts.js"></script>
 </head>
@@ -32,11 +33,35 @@
   </header>
   <main class="section">
     <div class="container narrow">
-      <h1>Thanks — message received</h1>
-      <p>We’ll be in touch shortly.</p>
-      <p><a href="index.html">Back to home</a></p>
+      <h1>Thanks — we have your message</h1>
+      <p id="thanksLead">We reply within one business day.</p>
+
+      <div class="booking-card" data-booking hidden>
+        <div>
+          <strong>Want to skip the back-and-forth?</strong>
+          <p>Pick a 30-minute slot now and we will come prepared.</p>
+        </div>
+        <a class="btn" data-booking-link href="#" target="_blank" rel="noopener">Book a call</a>
+      </div>
+
+      <h2 class="thanks-next">While you wait</h2>
+      <ul class="thanks-list">
+        <li><a href="https://demo.colemanintegrated.com">Open the live demo</a> — the portal running against real lab devices.</li>
+        <li><a href="pricing.html">Review the plans</a> — every plan includes all 27 frameworks.</li>
+        <li><a href="index.html">Back to home</a></li>
+      </ul>
     </div>
   </main>
+  <script>
+    (function () {
+      var PLANS = { starter: 'Starter', team: 'Team', pro: 'Pro', enterprise: 'Enterprise', msp: 'the MSP partner program' };
+      var plan = (new URLSearchParams(location.search).get('plan') || '').toLowerCase();
+      if (PLANS[plan]) {
+        document.getElementById('thanksLead').textContent =
+          'You asked about ' + PLANS[plan] + '. We reply within one business day.';
+      }
+    })();
+  </script>
   <footer class="site-footer"><div class="container"><p>© <span id="year"></span> Coleman Integrated Solutions</p></div></footer>
 </body>
 </html>

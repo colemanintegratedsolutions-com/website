@@ -1,4 +1,12 @@
+// Scheduling page for "Book a call" (Microsoft Bookings or similar). While this is empty the
+// booking cards on contact.html and thanks.html stay hidden; paste the public URL here to turn them on.
+const BOOKING_URL = '';
+
 document.addEventListener('DOMContentLoaded', () => {
+  if (/^https:\/\//.test(BOOKING_URL)) {
+    document.querySelectorAll('[data-booking-link]').forEach(a => { a.href = BOOKING_URL; });
+    document.querySelectorAll('[data-booking]').forEach(el => { el.hidden = false; });
+  }
   const yEl = document.getElementById('year');
   if (yEl) yEl.textContent = new Date().getFullYear();
   const toggle = document.querySelector('.nav-toggle');

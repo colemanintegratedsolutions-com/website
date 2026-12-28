@@ -40,25 +40,69 @@
 
   <main class="section">
     <div class="container narrow">
-      <h1>Contact</h1>
-      <p>Prefer email? Write to <a href="mailto:kyle.coleman@colemanintegrated.com">kyle.coleman@colemanintegrated.com</a></p>
+      <h1 id="contactTitle">Contact</h1>
+      <p id="contactLead">Tell us about your network and what you need to prove. We reply within one business day.</p>
 
-      <!-- Direct-to-email via FormSubmit.co; replace 'disabled=true' once tested -->
-      <form class="form" action="https://formsubmit.co/kyle.coleman@colemanintegrated.com" method="POST">
-        <!-- FormSubmit options -->
+      <div class="booking-card" data-booking hidden>
+        <div>
+          <strong>Rather talk it through?</strong>
+          <p>Pick a 30-minute slot. No preparation needed.</p>
+        </div>
+        <a class="btn" data-booking-link href="#" target="_blank" rel="noopener">Book a call</a>
+      </div>
+
+      <form class="form" id="leadForm" action="https://formsubmit.co/kyle.coleman@colemanintegrated.com" method="POST">
         <input type="hidden" name="_subject" value="New lead — Coleman Integrated Solutions">
+        <input type="hidden" name="_next" value="https://colemanintegrated.com/thanks.html">
         <input type="hidden" name="_captcha" value="false">
         <input type="hidden" name="_template" value="table">
-        <input type="text" name="_honey" style="display:none">
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
 
-        <label>Full name<input name="name" required></label>
-        <label>Email<input type="email" name="email" required></label>
-        <label>Company<input name="company"></label>
-        <label>Message<textarea name="message" rows="5" required></textarea></label>
+        <label>Full name<input name="name" autocomplete="name" required></label>
+        <label>Work email<input type="email" name="email" autocomplete="email" required></label>
+        <label>Company<input name="company" autocomplete="organization"></label>
+        <div class="form-row">
+          <label>Interested in
+            <select name="plan" id="leadPlan">
+              <option value="">Not sure yet</option>
+              <option value="starter">Starter · 25 devices</option>
+              <option value="team">Team · 75 devices</option>
+              <option value="pro">Pro · 200 devices</option>
+              <option value="enterprise">Enterprise · 1,000 devices</option>
+              <option value="msp">MSP partner program</option>
+              <option value="services">Network audit or project work</option>
+            </select>
+          </label>
+          <label>Network devices (roughly)<input name="devices" id="leadDevices" inputmode="numeric" placeholder="e.g. 60"></label>
+        </div>
+        <label>Anything we should know?<textarea name="message" rows="5" placeholder="Frameworks you answer to, audit dates, vendors on the network…"></textarea></label>
         <button class="btn" type="submit">Send</button>
+        <p class="form-note">Prefer email? <a href="mailto:kyle.coleman@colemanintegrated.com">kyle.coleman@colemanintegrated.com</a></p>
       </form>
     </div>
   </main>
+  <script>
+    // Carry the plan picked on the pricing page into the form, the e-mail subject and the thanks page.
+    (function () {
+      var PLANS = { starter: 'Starter', team: 'Team', pro: 'Pro', enterprise: 'Enterprise', msp: 'MSP partner program', services: 'Network audit or project work' };
+      var q = new URLSearchParams(location.search);
+      var sel = document.getElementById('leadPlan');
+      var form = document.getElementById('leadForm');
+      var plan = (q.get('plan') || '').toLowerCase();
+      if (PLANS[plan]) {
+        sel.value = plan;
+        document.getElementById('contactTitle').textContent =
+          plan === 'msp' ? 'Become an MSP partner' : plan === 'services' ? 'Contact' : 'Get started with ' + PLANS[plan];
+      }
+      var dev = parseInt(q.get('devices'), 10);
+      if (dev > 0 && dev < 1000000) document.getElementById('leadDevices').value = dev;
+      form.addEventListener('submit', function () {
+        var p = sel.value;
+        form.elements['_subject'].value = 'New lead — ' + (PLANS[p] ? PLANS[p] : 'Coleman Integrated Solutions');
+        form.elements['_next'].value = 'https://colemanintegrated.com/thanks.html' + (PLANS[p] ? '?plan=' + p : '');
+      });
+    })();
+  </script>
   <footer class="site-footer"><div class="container"><p>© <span id="year"></span> Coleman Integrated Solutions</p></div></footer>
 </body>
 </html>

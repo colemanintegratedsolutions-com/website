@@ -678,7 +678,7 @@
         noteEl.textContent = 'Above 1,000 devices Enterprise is priced in bands. Contact us for a quote for your environment.';
       }
       ctaEl.textContent = 'Get started with ' + best.name + ' →';
-      ctaEl.href = 'contact.html?plan=' + best.slug;
+      ctaEl.href = 'contact.html?plan=' + best.slug + '&devices=' + devices;
     }
     slider.addEventListener('input', updateROI);
     updateROI();
