@@ -1,7 +1,17 @@
 {
   "source": "https://www.bleepingcomputer.com/feed/",
-  "updated": "2026-12-29T02:42:46Z",
+  "updated": "2026-12-29T10:18:17Z",
   "items": [
+    {
+      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+      "pubDate": "Tue, 29 Dec 2026 04:16:32 -0500"
+    },
+    {
+      "title": "Citrix discloses breach, urges customers to rotate credentials",
+      "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+      "pubDate": "Tue, 29 Dec 2026 03:14:58 -0500"
+    },
     {
       "title": "Japan suspends some online services after My Number Portal breach",
       "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
@@ -51,16 +61,6 @@
       "title": "Rogers warns of data breach impacting internet and TV customers",
       "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
       "pubDate": "Sun, 27 Dec 2026 10:37:46 -0500"
-    },
-    {
-      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-      "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-      "pubDate": "Sat, 26 Dec 2026 11:49:38 -0500"
-    },
-    {
-      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-      "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-      "pubDate": "Sat, 26 Dec 2026 10:32:34 -0500"
     }
   ]
 }
